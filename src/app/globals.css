@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
 :root {
-  /* Base colors */
-  --background: #070b14;
-  --background-secondary: #0c1222;
+  /* Base colors - Neutral dark slate for better contrast with blue elements */
+  --background: #09090b;
+  --background-secondary: #121215;
   --foreground: #e8eaf0;
 
   /* Primary brand colors */
@@ -18,11 +18,11 @@
   --purple: #8b5cf6;
   --purple-glow: rgba(139, 92, 246, 0.12);
 
-  /* Card colors */
-  --card-bg: rgba(12, 18, 34, 0.6);
-  --card-border: rgba(59, 155, 255, 0.08);
-  --card-border-hover: rgba(59, 155, 255, 0.2);
-  --card-glow: rgba(13, 127, 242, 0.05);
+  /* Card colors - Updated for neutral background */
+  --card-bg: rgba(18, 18, 21, 0.6);
+  --card-border: rgba(59, 155, 255, 0.1);
+  --card-border-hover: rgba(59, 155, 255, 0.25);
+  --card-glow: rgba(13, 127, 242, 0.08);
 }
 
 * {
@@ -39,8 +39,8 @@ body {
   background-image:
     /* Noise texture overlay */
     url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E"),
-    /* Main gradient */
-    linear-gradient(135deg, #070b14 0%, #0c1222 25%, #0f172a 50%, #0c1222 75%, #070b14 100%);
+    /* Main gradient - Neutral charcoal tones */
+    linear-gradient(135deg, #09090b 0%, #121215 25%, #18181b 50%, #121215 75%, #09090b 100%);
   background-blend-mode: overlay, normal;
   color: var(--foreground);
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -54,7 +54,7 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  background: #0c1222;
+  background: #121215;
 }
 
 ::-webkit-scrollbar-thumb {
@@ -71,30 +71,30 @@ body {
    ============================================ */
 
 .glass {
-  background: rgba(12, 18, 34, 0.5);
+  background: rgba(18, 18, 21, 0.5);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(59, 155, 255, 0.06);
+  border: 1px solid rgba(59, 155, 255, 0.08);
   box-shadow:
-    0 4px 24px -1px rgba(0, 0, 0, 0.2),
+    0 4px 24px -1px rgba(0, 0, 0, 0.25),
     0 0 1px 0 rgba(255, 255, 255, 0.05) inset;
 }
 
 .glass-nav {
-  background: rgba(7, 11, 20, 0.75);
+  background: rgba(9, 9, 11, 0.85);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
-  border: 1px solid rgba(59, 155, 255, 0.08);
+  border: 1px solid rgba(59, 155, 255, 0.1);
   box-shadow:
-    0 4px 30px rgba(0, 0, 0, 0.3),
+    0 4px 30px rgba(0, 0, 0, 0.35),
     0 0 1px 0 rgba(255, 255, 255, 0.05) inset;
 }
 
 /* Premium glassmorphism card */
 .glass-card {
   background: linear-gradient(135deg,
-      rgba(12, 18, 34, 0.7) 0%,
-      rgba(15, 23, 42, 0.5) 100%);
+      rgba(18, 18, 21, 0.7) 0%,
+      rgba(24, 24, 27, 0.5) 100%);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
   border: 1px solid rgba(59, 155, 255, 0.08);
@@ -332,7 +332,7 @@ select:focus {
 /* Code block styling */
 .code-block {
   font-family: 'Fira Code', 'Consolas', monospace;
-  background: rgba(7, 11, 20, 0.8);
+  background: rgba(9, 9, 11, 0.8);
   border: 1px solid rgba(34, 211, 238, 0.15);
   color: #22d3ee;
   box-shadow:

@@ -27,8 +27,8 @@ export function Navigation() {
             transition={{ duration: 0.5, delay: 0.2 }}
         >
             <div className={`
-        flex items-center justify-between px-6 py-3
-        glass-nav rounded-2xl
+        flex items-center justify-between px-6 h-16
+        glass-nav rounded-2xl overflow-visible
         transition-all duration-300
         ${scrolled ? 'shadow-lg shadow-[#0D7FF2]/10' : ''}
       `}>
@@ -38,10 +38,11 @@ export function Navigation() {
                     whileHover={{ scale: 1.02 }}
                     onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
                 >
-                    <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-[#0D7FF2] to-cyan-500 flex items-center justify-center">
-                        <span className="text-white font-bold text-base">A</span>
-                    </div>
-                    <span className="text-lg font-bold gradient-text">ALeadMate</span>
+                    <img
+                        src="/images/4-removebg-preview.png"
+                        alt="GrowthAsist"
+                        className="h-10 w-auto scale-[2.5] origin-left"
+                    />
                 </motion.div>
 
                 {/* Navigation Links - Hidden on mobile */}
@@ -69,7 +70,7 @@ export function Navigation() {
                 {/* CTA Button */}
                 <GlowButton
                     onClick={() => scrollToSection('beta-form')}
-                    className="text-sm py-2 px-5"
+                    className="text-xs py-1.5 px-2"
                 >
                     Start Assessment
                 </GlowButton>

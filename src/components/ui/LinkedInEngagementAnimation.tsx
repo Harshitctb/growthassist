@@ -114,7 +114,7 @@ function LinkedInPostCard() {
         <motion.div
             className="relative w-full max-w-md rounded-2xl p-5"
             style={{
-                background: 'linear-gradient(135deg, rgba(12, 18, 34, 0.8) 0%, rgba(15, 23, 42, 0.6) 100%)',
+                background: 'linear-gradient(135deg, rgba(18, 18, 21, 0.8) 0%, rgba(24, 24, 27, 0.6) 100%)',
                 backdropFilter: 'blur(20px)',
                 border: '1px solid rgba(59, 155, 255, 0.1)',
                 boxShadow: '0 8px 32px -4px rgba(0, 0, 0, 0.4), 0 0 1px 0 rgba(255, 255, 255, 0.05) inset',

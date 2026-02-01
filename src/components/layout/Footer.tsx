@@ -11,10 +11,11 @@ export function Footer() {
                         className="flex items-center gap-2"
                         whileHover={{ scale: 1.02 }}
                     >
-                        <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#0D7FF2] to-cyan-500 flex items-center justify-center">
-                            <span className="text-white font-bold text-lg">A</span>
-                        </div>
-                        <span className="text-xl font-bold gradient-text">ALeadMate</span>
+                        <img
+                            src="/images/logo2.png-removebg-preview.png"
+                            alt="ALeadMate"
+                            className="h-10 w-auto"
+                        />
                     </motion.div>
 
                     <div className="flex items-center gap-6">

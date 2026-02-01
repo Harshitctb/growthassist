@@ -57,12 +57,19 @@ export function HeroSection() {
                             {/* Social Proof */}
                             <div className="flex items-center gap-3">
                                 <div className="flex -space-x-2">
-                                    {[1, 2, 3, 4].map((i) => (
+                                    {[
+                                        { id: 1, gradient: 'from-blue-500 to-cyan-500' },
+                                        { id: 2, gradient: 'from-purple-500 to-pink-500' },
+                                        { id: 3, gradient: 'from-cyan-500 to-teal-500' },
+                                        { id: 4, gradient: 'from-amber-500 to-orange-500' },
+                                    ].map((avatar) => (
                                         <div
-                                            key={i}
-                                            className="w-10 h-10 rounded-full border-2 border-[#0a0a0a] bg-gradient-to-br from-[#0D7FF2]/50 to-cyan-500/50 flex items-center justify-center"
+                                            key={avatar.id}
+                                            className={`w-10 h-10 rounded-full border-2 border-[#0a0a0a] bg-gradient-to-br ${avatar.gradient} flex items-center justify-center`}
                                         >
-                                            <span className="text-white/80 text-xs font-semibold">{String.fromCharCode(64 + i)}</span>
+                                            <svg className="w-5 h-5 text-white/90" fill="currentColor" viewBox="0 0 24 24">
+                                                <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
+                                            </svg>
                                         </div>
                                     ))}
                                 </div>
